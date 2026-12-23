@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://mashuk059.github.io/personalwebsite/sitemap.xml
+Sitemap: https://mashuk059.github.io/mamunur.mashuk/sitemap.xml

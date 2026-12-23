@@ -5,10 +5,10 @@ Open index.html in a browser to preview the website locally. The site runs on st
 ## Publish on GitHub Pages
 
 1. Extract the ZIP. Keep a copy of your existing site or the last working commit. Review the public text, work dates, figures, contact email and résumé before publishing.
-2. Open [your repository](https://github.com/mashuk059/personalwebsite) and select the main branch. Choose **Add file → Upload files**. Drag the extracted files and folders into the repository root, keeping the folder structure intact. The homepage must be at the top level. Do not upload the ZIP itself or a parent folder.
+2. Open [your repository](https://github.com/Mashuk059/mamunur.mashuk) and select the main branch. Choose **Add file → Upload files**. Drag the extracted files and folders into the repository root, keeping the folder structure intact. The homepage must be at the top level. Do not upload the ZIP itself or a parent folder.
 3. Review the replacements, including index.html, and commit the changes to main. You can also copy the extracted files into a local clone and commit and push them with GitHub Desktop.
 4. Under **Settings → Pages**, check **Deploy from a branch**, **main**, **/(root)**. Save if you changed the settings. See the [GitHub Pages guide](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
-5. Check the [live portfolio](https://mashuk059.github.io/personalwebsite/) once deployment finishes. Refresh the page and test the résumé download, supplier dashboard, project links and the contact options on your phone.
+5. Check the [live portfolio](https://mashuk059.github.io/mamunur.mashuk/) once deployment finishes. Refresh the page and test the résumé download, supplier dashboard, project links and the contact options on your phone.
 
 ## Contact form
 
